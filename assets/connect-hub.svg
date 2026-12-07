@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" font-family="DejaVu Sans Mono, monospace">
+  <rect width="1280" height="330" fill="#050811"/>
+  <text x="60" y="42" fill="#00F5FF" font-size="18" letter-spacing="2">SEC.08 // CONNECT</text>
+  <text x="60" y="88" fill="#F8FAFC" font-size="32" font-weight="bold" letter-spacing="1">LET'S BUILD SOMETHING SOLID.</text>
+  <g font-size="20">
+    <rect x="80" y="122" width="10" height="10" fill="#00F5FF"><animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect>
+    <text x="112" y="133" fill="#00F5FF">GITHUB<animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.0s" repeatCount="indefinite"/></text>
+    <text x="300" y="133" fill="#F8FAFC">github.com/vagu3s0ul</text>
+    <text x="1200" y="133" fill="#94A3B8" text-anchor="end">↗</text>
+    <rect x="80" y="172" width="10" height="10" fill="#FF2A6D"><animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.5s" repeatCount="indefinite"/></rect>
+    <text x="112" y="183" fill="#FF2A6D">PORTFOLIO<animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="0.5s" repeatCount="indefinite"/></text>
+    <text x="300" y="183" fill="#F8FAFC">faran.spscsialkot.com</text>
+    <text x="1200" y="183" fill="#94A3B8" text-anchor="end">↗</text>
+    <rect x="80" y="222" width="10" height="10" fill="#A855F7"><animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="1.0s" repeatCount="indefinite"/></rect>
+    <text x="112" y="233" fill="#A855F7">LINKEDIN<animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="1.0s" repeatCount="indefinite"/></text>
+    <text x="300" y="233" fill="#F8FAFC">linkedin.com/in/ahmed-faran</text>
+    <text x="1200" y="233" fill="#94A3B8" text-anchor="end">↗</text>
+    <rect x="80" y="272" width="10" height="10" fill="#39FF88"><animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect>
+    <text x="112" y="283" fill="#39FF88">EMAIL<animate attributeName="opacity" values="0.55;1;0.55" dur="4s" begin="1.5s" repeatCount="indefinite"/></text>
+    <text x="300" y="283" fill="#F8FAFC">ahmed_faran@outlook.com</text>
+    <text x="1200" y="283" fill="#94A3B8" text-anchor="end">↗</text>
+  </g>
+</svg>
