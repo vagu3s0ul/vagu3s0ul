@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" font-family="DejaVu Sans Mono, monospace">
+  <rect width="1280" height="220" fill="#050811"/>
+  <text x="60" y="42" fill="#00F5FF" font-size="18" letter-spacing="2">SEC.05 // VERIFIED MILESTONES</text>
+  <g stroke="#1A2E47" stroke-width="1.5">
+    <line x1="330" y1="72" x2="330" y2="172"/>
+    <line x1="640" y1="72" x2="640" y2="172"/>
+    <line x1="950" y1="72" x2="950" y2="172"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="195" y="128" fill="#00F5FF" font-size="52" font-weight="bold">10+<animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="0.0s" repeatCount="indefinite"/></text>
+    <text x="195" y="166" fill="#94A3B8" font-size="17">YEARS IN PRODUCTION</text>
+    <text x="485" y="128" fill="#00F5FF" font-size="52" font-weight="bold">50+<animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="0.5s" repeatCount="indefinite"/></text>
+    <text x="485" y="166" fill="#94A3B8" font-size="17">PRODUCTION SITES LIVE</text>
+    <text x="795" y="128" fill="#00F5FF" font-size="52" font-weight="bold">2013<animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="1.0s" repeatCount="indefinite"/></text>
+    <text x="795" y="166" fill="#94A3B8" font-size="17">HEAD OF IT SINCE</text>
+    <text x="1115" y="128" fill="#00F5FF" font-size="52" font-weight="bold">v1.4.23<animate attributeName="opacity" values="0.6;1;0.6" dur="4s" begin="1.5s" repeatCount="indefinite"/></text>
+    <text x="1115" y="166" fill="#94A3B8" font-size="17">ATTENDANCE APP — LIVE</text>
+  </g>
+</svg>
