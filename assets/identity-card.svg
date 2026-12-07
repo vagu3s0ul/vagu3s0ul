@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" font-family="DejaVu Sans Mono, monospace">
+  <rect width="1280" height="440" fill="#050811"/>
+  <text x="60" y="46" fill="#00F5FF" font-size="18" letter-spacing="2">SEC.01 // IDENTITY</text>
+  <text x="60" y="92" fill="#F8FAFC" font-size="32" font-weight="bold" letter-spacing="1">THE HUMAN BEHIND THE PIXELS.</text>
+  <rect x="60" y="120" width="1160" height="280" rx="10" fill="#09101F" stroke="#1A2E47" stroke-width="1.5"/>
+  <rect x="60" y="120" width="6" height="280" fill="#00F5FF"/>
+  <g font-size="18">
+    <text x="100" y="170" fill="#00F5FF">NAME</text>
+    <text x="340" y="170" fill="#F8FAFC" font-size="20">Ahmed Faran</text>
+    <text x="100" y="208" fill="#00F5FF">ROLE</text>
+    <text x="340" y="208" fill="#F8FAFC" font-size="20">Senior Full-Stack Developer &amp; IT Systems Specialist</text>
+    <text x="100" y="246" fill="#00F5FF">DAY JOB</text>
+    <text x="340" y="246" fill="#F8FAFC" font-size="20">Head of IT, Sialkot Public School &amp; College — since Sep 2013</text>
+    <text x="100" y="284" fill="#00F5FF">FREELANCE</text>
+    <text x="340" y="284" fill="#F8FAFC" font-size="20">50+ production sites live</text>
+    <text x="100" y="322" fill="#00F5FF">BASE</text>
+    <text x="340" y="322" fill="#F8FAFC" font-size="20">Sialkot, Punjab, Pakistan</text>
+    <text x="100" y="360" fill="#00F5FF">MISSION</text>
+    <text x="340" y="360" fill="#39FF88" font-size="20">A sponsored IT role abroad — 2027<animate attributeName="opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/></text>
+    <rect x="778" y="341" width="12" height="24" fill="#39FF88"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+  </g>
+</svg>
