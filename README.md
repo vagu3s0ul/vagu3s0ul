@@ -1,6 +1,10 @@
+<div align="center" markdown="1">
+
 ![FARAN.EXE — Senior Full-Stack Developer & IT Systems Specialist](assets/hero-banner.svg)
 
-![FARAN.EXE — Animated Monochrome ASCII Self-Portrait](assets/ascii-portrait.gif)
+</div>
+
+<div align="center" markdown="1">
 
 ![divider](assets/divider-cyber.svg)
 
@@ -8,11 +12,19 @@
 
 ![divider](assets/divider-cyber.svg)
 
+</div>
+
+<div align="center" markdown="1">
+
 `SEC.02 // EXHIBITION ARCHIVE`
 
 ## MY WORKING SYSTEMS.
 
 *Not a list of repositories — working systems, running in real schools, shops and homes. Each one solves a problem I was asked to fix.*
+
+</div>
+
+<div align="center" markdown="1">
 
 `01 // SIGNATURE PIECE · EXPO ATTENDANCE APP`
 
@@ -26,7 +38,11 @@ Expo attendance app for schools — face recognition, WhatsApp notifications for
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/Bio-Attendance)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `02 // SCHOOL ADMINISTRATION · FULL PLATFORM`
 
@@ -40,7 +56,11 @@ Full-featured school administration platform for student services, accounts, exa
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/complete-school-management-system)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `03 // POINT OF SALE · RESTAURANT SYSTEM`
 
@@ -54,7 +74,11 @@ Point-of-sale system for a restaurant, built on Node.js with a SQLite database.
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/Restaurant-POS)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `04 // EXAMINATION LOGISTICS · FULL-STACK WEB APP`
 
@@ -68,7 +92,11 @@ A full-stack web application for managing examination logistics in schools & col
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/exam-hall-management-software)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `05 // RESIDENTIAL COMMUNITIES · ROLE-BASED PLATFORM`
 
@@ -82,7 +110,11 @@ A complete, role-based web platform to manage bills, online payments, service re
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/housing-society-system)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `06 // WORDPRESS · WOOOCOMMERCE PAYMENTS`
 
@@ -96,7 +128,11 @@ A zero-dependency WooCommerce plugin adding native JazzCash and EasyPaisa hosted
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/pk-payment-gateways-for-wordpress-plugin)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `07 // WORDPRESS · AD MANAGEMENT`
 
@@ -110,7 +146,11 @@ A WordPress plugin to manage Google AdSense, Meta Audience Network, and custom H
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/wordpress-ad-manager-plugin)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `08 // AUTOMATION · HANDS-FREE YOUTUBE PIPELINE`
 
@@ -124,7 +164,11 @@ A hands-free pipeline that reads your video schedule from Google Sheets, pulls e
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/youtube-automation-software)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `09 // BIOMETRIC ATTENDANCE · HIKVISION INTEGRATION`
 
@@ -138,7 +182,11 @@ Biometric attendance system with Hikvision face-recognition device integration, 
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/custom---hikvision-attendance-management-software)
 
+</div>
+
 ---
+
+<div align="center" markdown="1">
 
 `10 // CHROME EXTENSION · VIDEO AUTOMATION`
 
@@ -152,6 +200,10 @@ A Chrome extension that batch-automates Google Flow video generation — queue y
 
 [**↗ INSPECT REPOSITORY**](https://github.com/vagu3s0ul/veomax_flow_extension)
 
+</div>
+
+<div align="center" markdown="1">
+
 ![divider](assets/divider-cyber.svg)
 
 `SEC.03 // TOOLBOX & PLUGINS`
@@ -160,17 +212,38 @@ A Chrome extension that batch-automates Google Flow video generation — queue y
 
 *WordPress plugins and utilities built for real sites — each one does a single job properly.*
 
-| PLUGIN | WHAT IT DOES |
-| --- | --- |
-| [visitor-analytics-wordpress-plugin](https://github.com/vagu3s0ul/visitor-analytics-wordpress-plugin) | Lightweight visitor tracking plugin with bot detection, geo-tagging, and traffic trend charts. |
-| [location-radius-wordpress-plugin](https://github.com/vagu3s0ul/location-radius-wordpress-plugin) | Adds a "your location" top bar with Pakistani-city search and filters RTCL classified listings to a configurable radius around the visitor's chosen city. |
-| [rest-api-to-android-app-notification-plugin](https://github.com/vagu3s0ul/rest-api-to-android-app-notification-plugin) | Adds a "Send Notification" menu to push a message to every registered app device — reading RTCL's existing Expo push-token table. |
+<table align="center">
+<tr>
+<th>PLUGIN</th>
+<th>WHAT IT DOES</th>
+</tr>
+<tr>
+<td><a href="https://github.com/vagu3s0ul/visitor-analytics-wordpress-plugin">visitor-analytics-wordpress-plugin</a></td>
+<td>Lightweight visitor tracking plugin with bot detection, geo-tagging, and traffic trend charts.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vagu3s0ul/location-radius-wordpress-plugin">location-radius-wordpress-plugin</a></td>
+<td>Adds a "your location" top bar with Pakistani-city search and filters RTCL classified listings to a configurable radius around the visitor's chosen city.</td>
+</tr>
+<tr>
+<td><a href="https://github.com/vagu3s0ul/rest-api-to-android-app-notification-plugin">rest-api-to-android-app-notification-plugin</a></td>
+<td>Adds a "Send Notification" menu to push a message to every registered app device — reading RTCL's existing Expo push-token table.</td>
+</tr>
+</table>
+
+</div>
+
+<div align="center" markdown="1">
 
 ![divider](assets/divider-cyber.svg)
 
 ![MY WORKING ARSENAL. — Verified Technology Arsenal](assets/tech-arsenal.svg)
 
 ![divider](assets/divider-cyber.svg)
+
+</div>
+
+<div align="center" markdown="1">
 
 `SEC.05 // LIVE TELEMETRY & ACTIVITY MATRIX`
 
@@ -190,6 +263,10 @@ A Chrome extension that batch-automates Google Flow video generation — queue y
 
 ![Verified Milestones: 10+ years, 50+ sites, Head of IT since 2013, Attendance App v1.4.23 live](assets/achievements-bar.svg)
 
+</div>
+
+<div align="center" markdown="1">
+
 ![divider](assets/divider-cyber.svg)
 
 `SEC.06 // LIVE CONTRIBUTION GRID · AUTOMATED VIA GITHUB ACTIONS`
@@ -198,11 +275,19 @@ A Chrome extension that batch-automates Google Flow video generation — queue y
 
 ![divider](assets/divider-cyber.svg)
 
+</div>
+
+<div align="center" markdown="1">
+
 `SEC.07 // ROOT SHELL SIMULATION`
 
 ![Secret Terminal — whoami, current_mission, focus, system_status](assets/secret-terminal.svg)
 
 ![divider](assets/divider-cyber.svg)
+
+</div>
+
+<div align="center" markdown="1">
 
 ![LET'S BUILD SOMETHING SOLID.](assets/connect-hub.svg)
 
@@ -212,3 +297,5 @@ A Chrome extension that batch-automates Google Flow video generation — queue y
 [![Email — ahmed_faran@outlook.com](https://img.shields.io/badge/EMAIL-ahmed_faran@outlook.com-39FF88?style=for-the-badge&logo=gmail&logoColor=050811&labelColor=09101F)](mailto:ahmed_faran@outlook.com)
 
 ![I DON'T JUST WRITE CODE. I BUILD SYSTEMS THAT RUN SCHOOLS, SHOPS & BUSINESSES. WELCOME TO FARAN.EXE.](assets/footer-banner.svg)
+
+</div>
